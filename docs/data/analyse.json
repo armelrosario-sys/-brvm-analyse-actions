@@ -1,33 +1,23 @@
 {
- "maj": "2026-12-01T05:58:38+00:00",
- "date_analyse": "01/12/2026",
+ "maj": "2026-12-02T13:11:30+00:00",
+ "date_analyse": "02/12/2026",
  "medianes": {
   "marche": {
    "per": 14.05,
    "pbr": null,
    "roe": null,
    "marge_nette": 10.515,
-   "dy_net": 4.29,
+   "dy_net": 4.43,
    "dette_cp": null,
-   "var_1a": 86.25
+   "var_1a": 60.0
   },
   "secteurs": {
-   "CB": {
-    "per": 11.629999999999999,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 7.875,
-    "dy_net": 5.015000000000001,
-    "dette_cp": null,
-    "taille": 8,
-    "repli_marche": false
-   },
    "FIN": {
     "per": 12.52,
     "pbr": null,
     "roe": null,
     "marge_nette": 37.965,
-    "dy_net": 3.785,
+    "dy_net": 4.1,
     "dette_cp": null,
     "taille": 16,
     "repli_marche": false
@@ -37,9 +27,29 @@
     "pbr": null,
     "roe": null,
     "marge_nette": 4.66,
-    "dy_net": 4.33,
+    "dy_net": 4.43,
     "dette_cp": null,
     "taille": 7,
+    "repli_marche": false
+   },
+   "CB": {
+    "per": 11.629999999999999,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 7.875,
+    "dy_net": 5.2,
+    "dette_cp": null,
+    "taille": 8,
+    "repli_marche": false
+   },
+   "IND": {
+    "per": 41.46,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 1.45,
+    "dy_net": 5.1,
+    "dette_cp": null,
+    "taille": 5,
     "repli_marche": false
    },
    "SPU": {
@@ -47,7 +57,7 @@
     "pbr": null,
     "roe": null,
     "marge_nette": 10.515,
-    "dy_net": 4.29,
+    "dy_net": 4.43,
     "dette_cp": null,
     "taille": 2,
     "repli_marche": true
@@ -57,7 +67,7 @@
     "pbr": null,
     "roe": null,
     "marge_nette": 10.515,
-    "dy_net": 4.29,
+    "dy_net": 4.43,
     "dette_cp": null,
     "taille": 4,
     "repli_marche": true
@@ -67,20 +77,10 @@
     "pbr": null,
     "roe": null,
     "marge_nette": 10.515,
-    "dy_net": 4.29,
+    "dy_net": 4.43,
     "dette_cp": null,
     "taille": 3,
     "repli_marche": true
-   },
-   "IND": {
-    "per": 41.46,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 1.45,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 5,
-    "repli_marche": false
    }
   }
  },
@@ -88,13 +88,13 @@
   "ABJC": {
    "scores": {
     "performances": 100,
-    "perspectives": 100,
+    "perspectives": 50,
     "remuneration": 50,
     "valorisation": 25
    },
    "libelles": {
     "performances": "Excellent",
-    "perspectives": "Excellent",
+    "perspectives": "Bon",
     "remuneration": "Bon",
     "valorisation": "Mitigé"
    },
@@ -115,17 +115,17 @@
       "coul": "vert"
      },
      {
-      "txt": "Tendance de fond haussière (cours vs moyenne 12 mois).",
-      "coul": "vert"
+      "txt": "Tendance de fond baissière (cours vs moyenne 12 mois).",
+      "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +90.5 % (médiane du marché : +86.2 %).",
-      "coul": "vert"
+      "txt": "Performance sur 1 an de +53.6 % (médiane du marché : +60.0 %).",
+      "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.80 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 7.19 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -150,19 +150,20 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    2209,
-    2514
+    1940,
+    2207
    ],
    "conclusion": [
-    "Nous recommandons de conserver SERVAIR ABIDJAN  COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Attention : le dernier dividende (206 FCFA par action) représente 167 % du bénéfice — un versement exceptionnel, vraisemblablement non reconductible, qui ne doit pas être interprété comme un rendement récurrent. Au cours actuel de 3 200 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 209 et 2 514 FCFA, soit environ 21 % à 31 % sous le cours actuel."
+    "Recommandation plafonnée à \"Conserver\" : ce titre fait partie des 20 % les moins échangés du marché (risque de ne pas pouvoir exécuter un ordre dans de bonnes conditions), indépendamment de la qualité de ses fondamentaux.",
+    "Nous recommandons de conserver SERVAIR ABIDJAN  COTE D'IVOIRE. L'entreprise affiche une rentabilité solide. En revanche, une valorisation exigeante appellent à la vigilance.",
+    "Attention : le dernier dividende (206 FCFA par action) représente 167 % du bénéfice — un versement exceptionnel, vraisemblablement non reconductible, qui ne doit pas être interprété comme un rendement récurrent. Au cours actuel de 2 580 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 940 et 2 207 FCFA, soit environ 14 % à 25 % sous le cours actuel."
    ],
-   "score_global": 68.8,
-   "marge_categorie": 6.8,
+   "score_global": 55,
+   "marge_categorie": 7,
    "proche_seuil": false,
    "secteur_taille": 7,
    "secteur_repli_marche": false,
-   "liquidite_insuffisante": false,
+   "liquidite_insuffisante": true,
    "recommandation_en_attente_confirmation": false
   },
   "BBGC": {
@@ -201,12 +202,12 @@
    },
    "reco": "Acheter",
    "fourchette": [
-    8696,
-    9895
+    7308,
+    8316
    ],
    "conclusion": [
     "Nous recommandons d'acheter BRIDGE BANK GROUP COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et une dynamique favorable.",
-    "Au cours actuel de 9 995 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 8 696 et 9 895 FCFA, soit environ 1 % à 13 % sous le cours actuel."
+    "Au cours actuel de 8 400 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 7 308 et 8 316 FCFA, soit environ 1 % à 13 % sous le cours actuel."
    ],
    "score_global": 66.7,
    "marge_categorie": 4.7,
@@ -250,13 +251,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +61.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +43.4 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.68 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.02 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -281,12 +282,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    5533,
-    6297
+    5124,
+    5831
    ],
    "conclusion": [
     "Nous recommandons de conserver BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN. L'entreprise affiche une rentabilité solide et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 8 540 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 533 et 6 297 FCFA, soit environ 26 % à 35 % sous le cours actuel."
+    "Au cours actuel de 7 600 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 124 et 5 831 FCFA, soit environ 23 % à 33 % sous le cours actuel."
    ],
    "score_global": 58.2,
    "marge_categorie": 3.8,
@@ -330,13 +331,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +87.6 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +79.5 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.26 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.40 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -361,13 +362,13 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    24140,
-    27470
+    23540,
+    26787
    ],
    "conclusion": [
     "Signal du jour : Acheter, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
     "Nous recommandons de conserver BICI COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 31 985 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 24 140 et 27 470 FCFA, soit environ 14 % à 25 % sous le cours actuel."
+    "Au cours actuel de 30 605 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 23 540 et 26 787 FCFA, soit environ 12 % à 23 % sous le cours actuel."
    ],
    "score_global": 83.2,
    "marge_categorie": 21.2,
@@ -411,7 +412,7 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +32.7 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +31.9 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
@@ -480,13 +481,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +115.3 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +89.9 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.66 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 6.42 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -511,12 +512,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    5691,
-    6476
+    5215,
+    5934
    ],
    "conclusion": [
     "Nous recommandons de conserver BANK OF AFRICA BENIN. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 9 300 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 691 et 6 476 FCFA, soit environ 30 % à 39 % sous le cours actuel."
+    "Au cours actuel de 8 205 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 215 et 5 934 FCFA, soit environ 28 % à 36 % sous le cours actuel."
    ],
    "score_global": 50.0,
    "marge_categorie": 12.0,
@@ -560,13 +561,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +125.6 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +108.9 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.41 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 4.76 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -591,12 +592,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    4655,
-    5297
+    4394,
+    5000
    ],
    "conclusion": [
     "Nous recommandons de conserver BANK OF AFRICA BURKINA FASO. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, des performances dégradées et une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 8 100 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 4 655 et 5 297 FCFA, soit environ 35 % à 43 % sous le cours actuel."
+    "Au cours actuel de 7 500 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 4 394 et 5 000 FCFA, soit environ 33 % à 41 % sous le cours actuel."
    ],
    "score_global": 47.8,
    "marge_categorie": 9.8,
@@ -640,13 +641,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +88.3 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +89.9 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.76 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 4.72 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -671,12 +672,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    7735,
-    8801
+    7776,
+    8848
    ],
    "conclusion": [
     "Nous recommandons de conserver BANK OF AFRICA COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 11 290 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 7 735 et 8 801 FCFA, soit environ 22 % à 31 % sous le cours actuel."
+    "Au cours actuel de 11 385 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 7 776 et 8 848 FCFA, soit environ 22 % à 32 % sous le cours actuel."
    ],
    "score_global": 81.2,
    "marge_categorie": 19.2,
@@ -689,13 +690,13 @@
   "BOAM": {
    "scores": {
     "performances": 75,
-    "perspectives": 67,
+    "perspectives": 83,
     "remuneration": 83,
     "valorisation": 25
    },
    "libelles": {
     "performances": "Excellent",
-    "perspectives": "Bon",
+    "perspectives": "Excellent",
     "remuneration": "Excellent",
     "valorisation": "Mitigé"
    },
@@ -720,13 +721,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +68.9 % (médiane du marché : +86.2 %).",
-      "coul": "orange"
+      "txt": "Performance sur 1 an de +60.0 % (médiane du marché : +60.0 %).",
+      "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.82 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 5.08 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -751,15 +752,15 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    4272,
-    4862
+    4142,
+    4713
    ],
    "conclusion": [
     "Nous recommandons de conserver BANK OF AFRICA MALI. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 5 700 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 4 272 et 4 862 FCFA, soit environ 15 % à 25 % sous le cours actuel."
+    "Au cours actuel de 5 400 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 4 142 et 4 713 FCFA, soit environ 13 % à 23 % sous le cours actuel."
    ],
-   "score_global": 62.5,
-   "marge_categorie": 0.5,
+   "score_global": 66.5,
+   "marge_categorie": 4.5,
    "proche_seuil": true,
    "secteur_taille": 16,
    "secteur_repli_marche": false,
@@ -800,13 +801,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +99.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +79.1 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.77 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 4.19 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -878,13 +879,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +86.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +74.5 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.94 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 5.27 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -909,12 +910,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    5412,
-    6159
+    5188,
+    5904
    ],
    "conclusion": [
     "Nous recommandons de conserver BANK OF AFRICA SENEGAL. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 8 195 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 412 et 6 159 FCFA, soit environ 25 % à 34 % sous le cours actuel."
+    "Au cours actuel de 7 680 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 188 et 5 904 FCFA, soit environ 23 % à 32 % sous le cours actuel."
    ],
    "score_global": 81.2,
    "marge_categorie": 19.2,
@@ -927,13 +928,13 @@
   "CABC": {
    "scores": {
     "performances": 100,
-    "perspectives": 83,
+    "perspectives": 50,
     "remuneration": 100,
     "valorisation": 50
    },
    "libelles": {
     "performances": "Excellent",
-    "perspectives": "Excellent",
+    "perspectives": "Bon",
     "remuneration": "Excellent",
     "valorisation": "Bon"
    },
@@ -954,17 +955,17 @@
       "coul": "orange"
      },
      {
-      "txt": "Tendance de fond haussière (cours vs moyenne 12 mois).",
-      "coul": "vert"
+      "txt": "Tendance de fond baissière (cours vs moyenne 12 mois).",
+      "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +148.8 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +123.8 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.58 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 5.10 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -989,13 +990,13 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    2061,
-    2345
+    1930,
+    2196
    ],
    "conclusion": [
     "Recommandation plafonnée à \"Conserver\" : ce titre fait partie des 20 % les moins échangés du marché (risque de ne pas pouvoir exécuter un ordre dans de bonnes conditions), indépendamment de la qualité de ses fondamentaux.",
-    "Nous recommandons de conserver SICABLE COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 2 985 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 061 et 2 345 FCFA, soit environ 21 % à 31 % sous le cours actuel."
+    "Nous recommandons de conserver SICABLE COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis.",
+    "Au cours actuel de 2 685 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 930 et 2 196 FCFA, soit environ 18 % à 28 % sous le cours actuel."
    ],
    "score_global": 55,
    "marge_categorie": 7,
@@ -1039,13 +1040,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +222.7 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +207.4 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.59 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 2.72 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -1070,12 +1071,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    18319,
-    20845
+    17670,
+    20108
    ],
    "conclusion": [
     "Nous recommandons de conserver CORIS BANK INTERNATIONAL BURKINA FASO. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 31 305 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 18 319 et 20 845 FCFA, soit environ 33 % à 41 % sous le cours actuel."
+    "Au cours actuel de 29 815 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 17 670 et 20 108 FCFA, soit environ 33 % à 41 % sous le cours actuel."
    ],
    "score_global": 77.0,
    "marge_categorie": 15.0,
@@ -1119,13 +1120,13 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +114.4 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +72.7 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 0.45 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 0.56 % (médiane du marché : 4.43 %).",
       "coul": "rouge"
      },
      {
@@ -1150,13 +1151,13 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    1140,
-    1297
+    1020,
+    1161
    ],
    "conclusion": [
     "Recommandation plafonnée à \"Conserver\" : ce titre fait partie des 20 % les moins échangés du marché (risque de ne pas pouvoir exécuter un ordre dans de bonnes conditions), indépendamment de la qualité de ses fondamentaux.",
     "Nous recommandons de conserver CFAO MOTORS COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 1 415 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 140 et 1 297 FCFA, soit environ 8 % à 19 % sous le cours actuel."
+    "Au cours actuel de 1 140 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (1 020 à 1 161 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
    ],
    "score_global": 55,
    "marge_categorie": 7,
@@ -1200,13 +1201,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +128.3 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +99.6 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.72 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.11 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -1231,12 +1232,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    3548,
-    4037
+    3261,
+    3710
    ],
    "conclusion": [
     "Nous recommandons de conserver CIE COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 5 250 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 3 548 et 4 037 FCFA, soit environ 23 % à 32 % sous le cours actuel."
+    "Au cours actuel de 4 590 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 3 261 et 3 710 FCFA, soit environ 19 % à 29 % sous le cours actuel."
    ],
    "score_global": 58.2,
    "marge_categorie": 3.8,
@@ -1249,13 +1250,13 @@
   "ECOC": {
    "scores": {
     "performances": 100,
-    "perspectives": 83,
+    "perspectives": 50,
     "remuneration": 100,
     "valorisation": 25
    },
    "libelles": {
     "performances": "Excellent",
-    "perspectives": "Excellent",
+    "perspectives": "Bon",
     "remuneration": "Excellent",
     "valorisation": "Mitigé"
    },
@@ -1276,17 +1277,17 @@
       "coul": "vert"
      },
      {
-      "txt": "Tendance de fond haussière (cours vs moyenne 12 mois).",
-      "coul": "vert"
+      "txt": "Tendance de fond baissière (cours vs moyenne 12 mois).",
+      "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +40.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +19.8 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.33 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 5.06 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -1311,15 +1312,15 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    12065,
-    13729
+    11043,
+    12566
    ],
    "conclusion": [
-    "Nous recommandons de conserver ECOBANK COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 16 250 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 12 065 et 13 729 FCFA, soit environ 16 % à 26 % sous le cours actuel."
+    "Nous recommandons de conserver ECOBANK COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis. En revanche, une valorisation exigeante appellent à la vigilance.",
+    "Au cours actuel de 13 900 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 11 043 et 12 566 FCFA, soit environ 10 % à 21 % sous le cours actuel."
    ],
-   "score_global": 77.0,
-   "marge_categorie": 15.0,
+   "score_global": 68.8,
+   "marge_categorie": 6.8,
    "proche_seuil": false,
    "secteur_taille": 16,
    "secteur_repli_marche": false,
@@ -1360,13 +1361,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +281.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +212.5 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 1.36 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 1.66 % (médiane du marché : 4.43 %).",
       "coul": "rouge"
      },
      {
@@ -1391,12 +1392,12 @@
    },
    "reco": "Acheter",
    "fourchette": [
-    32,
-    37
+    28,
+    31
    ],
    "conclusion": [
     "Nous recommandons d'acheter Ecobank Transnational Incorporated TOGO. L'entreprise affiche une dynamique favorable.",
-    "Au cours actuel de 61 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 32 et 37 FCFA, soit environ 39 % à 48 % sous le cours actuel."
+    "Au cours actuel de 50 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 28 et 31 FCFA, soit environ 38 % à 44 % sous le cours actuel."
    ],
    "score_global": 62.5,
    "marge_categorie": 0.5,
@@ -1436,13 +1437,13 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de -65.4 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de -71.0 % (médiane du marché : +60.0 %).",
       "coul": "rouge"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 90.08 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 107.54 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -1515,13 +1516,13 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de -14.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de -16.4 % (médiane du marché : +60.0 %).",
       "coul": "rouge"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 6.29 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 6.45 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -1546,13 +1547,13 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    3222,
-    3666
+    3179,
+    3617
    ],
    "conclusion": [
     "Signal du jour : Vendre, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
     "Nous recommandons de conserver LOTERIE NATIONALE DU BENIN. En revanche, des performances dégradées et un momentum défavorable appellent à la vigilance.",
-    "Au cours actuel de 3 945 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 3 222 et 3 666 FCFA, soit environ 7 % à 18 % sous le cours actuel."
+    "Au cours actuel de 3 845 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 3 179 et 3 617 FCFA, soit environ 6 % à 17 % sous le cours actuel."
    ],
    "score_global": 35.2,
    "marge_categorie": 2.8,
@@ -1596,13 +1597,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +252.9 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +185.7 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.50 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 4.33 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -1627,21 +1628,21 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    1505,
-    1713
+    1331,
+    1515
    ],
    "conclusion": [
-    "Signal du jour : Acheter, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
+    "Recommandation plafonnée à \"Conserver\" : ce titre fait partie des 20 % les moins échangés du marché (risque de ne pas pouvoir exécuter un ordre dans de bonnes conditions), indépendamment de la qualité de ses fondamentaux.",
     "Nous recommandons de conserver NEI-CEDA COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 2 100 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 505 et 1 713 FCFA, soit environ 18 % à 28 % sous le cours actuel."
+    "Au cours actuel de 1 700 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 331 et 1 515 FCFA, soit environ 11 % à 22 % sous le cours actuel."
    ],
-   "score_global": 71.0,
-   "marge_categorie": 9.0,
+   "score_global": 55,
+   "marge_categorie": 7,
    "proche_seuil": false,
    "secteur_taille": 7,
    "secteur_repli_marche": false,
-   "liquidite_insuffisante": false,
-   "recommandation_en_attente_confirmation": true
+   "liquidite_insuffisante": true,
+   "recommandation_en_attente_confirmation": false
   },
   "NSBC": {
    "scores": {
@@ -1677,13 +1678,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +97.9 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +71.8 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.16 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.65 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -1708,13 +1709,13 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    12146,
-    13821
+    11056,
+    12581
    ],
    "conclusion": [
     "Signal du jour : Acheter, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
     "Nous recommandons de conserver NSIA BANQUE COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 19 000 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 12 146 et 13 821 FCFA, soit environ 27 % à 36 % sous le cours actuel."
+    "Au cours actuel de 16 495 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 11 056 et 12 581 FCFA, soit environ 24 % à 33 % sous le cours actuel."
    ],
    "score_global": 73.0,
    "marge_categorie": 11.0,
@@ -1727,13 +1728,13 @@
   "NTLC": {
    "scores": {
     "performances": 25,
-    "perspectives": 83,
+    "perspectives": 50,
     "remuneration": 83,
     "valorisation": 50
    },
    "libelles": {
     "performances": "Mitigé",
-    "perspectives": "Excellent",
+    "perspectives": "Bon",
     "remuneration": "Excellent",
     "valorisation": "Bon"
    },
@@ -1754,17 +1755,17 @@
       "coul": "vert"
      },
      {
-      "txt": "Tendance de fond haussière (cours vs moyenne 12 mois).",
-      "coul": "vert"
+      "txt": "Tendance de fond baissière (cours vs moyenne 12 mois).",
+      "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +14.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +6.6 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.74 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 5.07 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -1789,16 +1790,16 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    10499,
-    11947
+    10110,
+    11504
    ],
    "conclusion": [
-    "Nous recommandons de conserver NESTLE COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, des performances dégradées appellent à la vigilance.",
-    "Au cours actuel de 13 695 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 10 499 et 11 947 FCFA, soit environ 13 % à 23 % sous le cours actuel."
+    "Nous recommandons de conserver NESTLE COTE D'IVOIRE. L'entreprise affiche un dividende bien assis. En revanche, des performances dégradées appellent à la vigilance.",
+    "Au cours actuel de 12 800 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 10 110 et 11 504 FCFA, soit environ 10 % à 21 % sous le cours actuel."
    ],
-   "score_global": 60.2,
-   "marge_categorie": 1.8,
-   "proche_seuil": true,
+   "score_global": 52.0,
+   "marge_categorie": 10.0,
+   "proche_seuil": false,
    "secteur_taille": 8,
    "secteur_repli_marche": false,
    "liquidite_insuffisante": false,
@@ -1838,13 +1839,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +27.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +17.5 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.29 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 4.64 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -1869,12 +1870,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    2162,
-    2460
+    2062,
+    2346
    ],
    "conclusion": [
     "Nous recommandons de conserver ONATEL BURKINA FASO. L'entreprise affiche un dividende bien assis. En revanche, des performances dégradées et une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 3 050 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 162 et 2 460 FCFA, soit environ 19 % à 29 % sous le cours actuel."
+    "Au cours actuel de 2 820 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 062 et 2 346 FCFA, soit environ 17 % à 27 % sous le cours actuel."
    ],
    "score_global": 50.0,
    "marge_categorie": 12.0,
@@ -1918,13 +1919,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +49.5 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +34.5 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.02 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.35 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -1949,13 +1950,13 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    15825,
-    18007
+    14911,
+    16968
    ],
    "conclusion": [
     "Signal du jour : Acheter, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
     "Nous recommandons de conserver ORANGE COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 21 000 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 15 825 et 18 007 FCFA, soit environ 14 % à 25 % sous le cours actuel."
+    "Au cours actuel de 18 900 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 14 911 et 16 968 FCFA, soit environ 10 % à 21 % sous le cours actuel."
    ],
    "score_global": 72.8,
    "marge_categorie": 10.8,
@@ -1999,7 +2000,7 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +64.5 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +49.7 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
@@ -2022,12 +2023,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    2587,
-    2944
+    2480,
+    2822
    ],
    "conclusion": [
     "Nous recommandons de conserver ORAGROUP TOGO. En revanche, un momentum défavorable appellent à la vigilance.",
-    "Au cours actuel de 2 715 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (2 587 à 2 944 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
+    "Au cours actuel de 2 470 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (2 480 à 2 822 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
    ],
    "score_global": 45.8,
    "marge_categorie": 7.8,
@@ -2071,13 +2072,13 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de -11.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de -11.9 % (médiane du marché : +60.0 %).",
       "coul": "rouge"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.29 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 5.33 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -2102,12 +2103,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    5413,
-    6160
+    5390,
+    6133
    ],
    "conclusion": [
     "Nous recommandons de conserver PALM COTE D'IVOIRE. L'entreprise affiche un dividende bien assis. En revanche, des performances dégradées et un momentum défavorable appellent à la vigilance.",
-    "Au cours actuel de 7 500 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 413 et 6 160 FCFA, soit environ 18 % à 28 % sous le cours actuel."
+    "Au cours actuel de 7 445 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 390 et 6 133 FCFA, soit environ 18 % à 28 % sous le cours actuel."
    ],
    "score_global": 48.0,
    "marge_categorie": 10.0,
@@ -2151,13 +2152,13 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +41.4 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +38.1 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.33 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 4.43 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -2182,19 +2183,19 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    2728,
-    3104
+    2689,
+    3059
    ],
    "conclusion": [
     "Nous recommandons de conserver TRACTAFRIC MOTORS COTE D'IVOIRE. L'entreprise affiche un dividende bien assis. En revanche, des performances dégradées appellent à la vigilance.",
-    "Au cours actuel de 3 790 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 728 et 3 104 FCFA, soit environ 18 % à 28 % sous le cours actuel."
+    "Au cours actuel de 3 700 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 689 et 3 059 FCFA, soit environ 17 % à 27 % sous le cours actuel."
    ],
    "score_global": 50.0,
    "marge_categorie": 12.0,
    "proche_seuil": false,
    "secteur_taille": 7,
    "secteur_repli_marche": false,
-   "liquidite_insuffisante": true,
+   "liquidite_insuffisante": false,
    "recommandation_en_attente_confirmation": false
   },
   "SAFC": {
@@ -2227,7 +2228,7 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +376.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +355.0 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
@@ -2265,13 +2266,13 @@
   "SCRC": {
    "scores": {
     "performances": 0,
-    "perspectives": 100,
+    "perspectives": 50,
     "remuneration": 0,
     "valorisation": 25
    },
    "libelles": {
     "performances": "Mauvais",
-    "perspectives": "Excellent",
+    "perspectives": "Bon",
     "remuneration": "Mauvais",
     "valorisation": "Mitigé"
    },
@@ -2288,12 +2289,12 @@
       "coul": "vert"
      },
      {
-      "txt": "Tendance de fond haussière (cours vs moyenne 12 mois).",
-      "coul": "vert"
+      "txt": "Tendance de fond baissière (cours vs moyenne 12 mois).",
+      "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +122.0 % (médiane du marché : +86.2 %).",
-      "coul": "vert"
+      "txt": "Performance sur 1 an de +35.5 % (médiane du marché : +60.0 %).",
+      "coul": "orange"
      }
     ],
     "remuneration": [
@@ -2315,15 +2316,15 @@
    },
    "reco": "Vendre",
    "fourchette": [
-    1400,
-    1594
+    1024,
+    1165
    ],
    "conclusion": [
-    "Nous recommandons de vendre SUCRIVOIRE COTE D'IVOIRE. L'entreprise affiche une dynamique favorable. Cette recommandation s'appuie sur des performances dégradées et une valorisation exigeante.",
-    "Au cours actuel de 2 220 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 400 et 1 594 FCFA, soit environ 28 % à 37 % sous le cours actuel."
+    "Nous recommandons de vendre SUCRIVOIRE COTE D'IVOIRE. Cette recommandation s'appuie sur des performances dégradées et une valorisation exigeante.",
+    "Au cours actuel de 1 355 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 024 et 1 165 FCFA, soit environ 14 % à 24 % sous le cours actuel."
    ],
-   "score_global": 31.2,
-   "marge_categorie": 6.8,
+   "score_global": 18.8,
+   "marge_categorie": 19.2,
    "proche_seuil": false,
    "secteur_taille": 8,
    "secteur_repli_marche": false,
@@ -2364,13 +2365,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +115.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +73.6 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.50 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.09 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -2395,12 +2396,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    7632,
-    8684
+    6568,
+    7474
    ],
    "conclusion": [
     "Nous recommandons de conserver SODE COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, des performances dégradées et une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 12 690 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 7 632 et 8 684 FCFA, soit environ 32 % à 40 % sous le cours actuel."
+    "Au cours actuel de 10 245 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 6 568 et 7 474 FCFA, soit environ 27 % à 36 % sous le cours actuel."
    ],
    "score_global": 52.0,
    "marge_categorie": 10.0,
@@ -2444,13 +2445,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +95.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +79.2 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.95 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.21 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -2523,13 +2524,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +66.8 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +58.2 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.80 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 4.01 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -2554,12 +2555,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    26502,
-    30157
+    25632,
+    29167
    ],
    "conclusion": [
     "Nous recommandons de conserver SOCIETE GENERALE COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 38 950 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 26 502 et 30 157 FCFA, soit environ 23 % à 32 % sous le cours actuel."
+    "Au cours actuel de 36 950 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 25 632 et 29 167 FCFA, soit environ 21 % à 31 % sous le cours actuel."
    ],
    "score_global": 66.5,
    "marge_categorie": 4.5,
@@ -2603,13 +2604,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +105.8 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +78.7 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.18 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.66 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -2634,12 +2635,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    1510,
-    1718
+    1388,
+    1580
    ],
    "conclusion": [
     "Nous recommandons de conserver VIVO ENERGY COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 2 130 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 510 et 1 718 FCFA, soit environ 19 % à 29 % sous le cours actuel."
+    "Au cours actuel de 1 850 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 388 et 1 580 FCFA, soit environ 15 % à 25 % sous le cours actuel."
    ],
    "score_global": 58.2,
    "marge_categorie": 3.8,
@@ -2683,13 +2684,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +85.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +55.0 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.34 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.99 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -2714,12 +2715,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    5940,
-    6759
+    5309,
+    6041
    ],
    "conclusion": [
     "Nous recommandons de conserver SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 8 890 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 940 et 6 759 FCFA, soit environ 24 % à 33 % sous le cours actuel."
+    "Au cours actuel de 7 440 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 5 309 et 6 041 FCFA, soit environ 19 % à 29 % sous le cours actuel."
    ],
    "score_global": 72.8,
    "marge_categorie": 10.8,
@@ -2763,7 +2764,7 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +227.4 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +157.8 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
@@ -2832,13 +2833,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +108.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +93.5 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.50 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 2.68 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -2863,12 +2864,12 @@
    },
    "reco": "Acheter",
    "fourchette": [
-    36253,
-    41253
+    35076,
+    39914
    ],
    "conclusion": [
     "Nous recommandons d'acheter SOLIBRA COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 38 705 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (36 253 à 41 253 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
+    "Au cours actuel de 36 000 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (35 076 à 39 914 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
    ],
    "score_global": 89.5,
    "marge_categorie": 27.5,
@@ -2881,7 +2882,7 @@
   "SMBC": {
    "scores": {
     "performances": 50,
-    "perspectives": 83,
+    "perspectives": 100,
     "remuneration": 83,
     "valorisation": 50
    },
@@ -2912,13 +2913,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +61.1 % (médiane du marché : +86.2 %).",
-      "coul": "orange"
+      "txt": "Performance sur 1 an de +92.4 % (médiane du marché : +60.0 %).",
+      "coul": "vert"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.82 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.20 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -2943,16 +2944,16 @@
    },
    "reco": "Acheter",
    "fourchette": [
-    12199,
-    13882
+    13426,
+    15278
    ],
    "conclusion": [
     "Nous recommandons d'acheter SMB COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 14 500 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 12 199 et 13 882 FCFA, soit environ 4 % à 16 % sous le cours actuel."
+    "Au cours actuel de 17 320 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 13 426 et 15 278 FCFA, soit environ 12 % à 22 % sous le cours actuel."
    ],
-   "score_global": 66.5,
-   "marge_categorie": 4.5,
-   "proche_seuil": true,
+   "score_global": 70.8,
+   "marge_categorie": 8.8,
+   "proche_seuil": false,
    "secteur_taille": 4,
    "secteur_repli_marche": true,
    "liquidite_insuffisante": false,
@@ -2992,13 +2993,13 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de -82.3 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de -84.2 % (médiane du marché : +60.0 %).",
       "coul": "rouge"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 35.39 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 39.70 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -3023,12 +3024,12 @@
    },
    "reco": "Acheter",
    "fourchette": [
-    3094,
-    3521
+    2886,
+    3284
    ],
    "conclusion": [
     "Nous recommandons d'acheter SONATEL SENEGAL. L'entreprise affiche une rentabilité solide et un dividende bien assis. En revanche, un momentum défavorable appellent à la vigilance.",
-    "Attention : le dernier dividende (1 740 FCFA par action) représente 421 % du bénéfice — un versement exceptionnel, vraisemblablement non reconductible, qui ne doit pas être interprété comme un rendement récurrent. Au cours actuel de 4 425 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 3 094 et 3 521 FCFA, soit environ 20 % à 30 % sous le cours actuel."
+    "Attention : le dernier dividende (1 740 FCFA par action) représente 421 % du bénéfice — un versement exceptionnel, vraisemblablement non reconductible, qui ne doit pas être interprété comme un rendement récurrent. Au cours actuel de 3 945 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 886 et 3 284 FCFA, soit environ 17 % à 27 % sous le cours actuel."
    ],
    "score_global": 62.5,
    "marge_categorie": 0.5,
@@ -3041,13 +3042,13 @@
   "SOGC": {
    "scores": {
     "performances": 50,
-    "perspectives": 50,
+    "perspectives": 33,
     "remuneration": 83,
     "valorisation": 50
    },
    "libelles": {
     "performances": "Bon",
-    "perspectives": "Bon",
+    "perspectives": "Mitigé",
     "remuneration": "Excellent",
     "valorisation": "Bon"
    },
@@ -3072,13 +3073,13 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +4.0 % (médiane du marché : +86.2 %).",
-      "coul": "orange"
+      "txt": "Performance sur 1 an de -4.9 % (médiane du marché : +60.0 %).",
+      "coul": "rouge"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 6.02 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 6.57 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -3103,16 +3104,16 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    6740,
-    7669
+    6448,
+    7337
    ],
    "conclusion": [
-    "Nous recommandons de conserver SOGB COTE D'IVOIRE. L'entreprise affiche un dividende bien assis.",
-    "Au cours actuel de 7 900 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 6 740 et 7 669 FCFA, soit environ 3 % à 15 % sous le cours actuel."
+    "Nous recommandons de conserver SOGB COTE D'IVOIRE. L'entreprise affiche un dividende bien assis. En revanche, un momentum défavorable appellent à la vigilance.",
+    "Au cours actuel de 7 230 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (6 448 à 7 337 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
    ],
-   "score_global": 58.2,
-   "marge_categorie": 3.8,
-   "proche_seuil": true,
+   "score_global": 54.0,
+   "marge_categorie": 8.0,
+   "proche_seuil": false,
    "secteur_taille": 8,
    "secteur_repli_marche": false,
    "liquidite_insuffisante": false,
@@ -3152,13 +3153,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +23.1 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +17.7 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.64 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 3.81 % (médiane du marché : 4.43 %).",
       "coul": "orange"
      },
      {
@@ -3183,12 +3184,12 @@
    },
    "reco": "Acheter",
    "fourchette": [
-    7552,
-    8593
+    7399,
+    8420
    ],
    "conclusion": [
     "Nous recommandons d'acheter SAPH COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 8 000 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (7 552 à 8 593 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
+    "Au cours actuel de 7 650 FCFA, le titre se situe dans ou sous la fourchette d'entrée calculée (7 399 à 8 420 FCFA), un niveau d'achat jugé raisonnable au regard des fondamentaux."
    ],
    "score_global": 79.0,
    "marge_categorie": 17.0,
@@ -3201,13 +3202,13 @@
   "STAC": {
    "scores": {
     "performances": 0,
-    "perspectives": 33,
+    "perspectives": 67,
     "remuneration": 50,
     "valorisation": 50
    },
    "libelles": {
     "performances": "Mauvais",
-    "perspectives": "Mitigé",
+    "perspectives": "Bon",
     "remuneration": "Bon",
     "valorisation": "Bon"
    },
@@ -3224,11 +3225,11 @@
       "coul": "rouge"
      },
      {
-      "txt": "Tendance de fond baissière (cours vs moyenne 12 mois).",
-      "coul": "rouge"
+      "txt": "Tendance de fond haussière (cours vs moyenne 12 mois).",
+      "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +212.2 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +300.0 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
@@ -3251,32 +3252,31 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    972,
-    1106
+    1191,
+    1356
    ],
    "conclusion": [
-    "Signal du jour : Vendre, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
-    "Nous recommandons de conserver SETAO COTE D'IVOIRE. En revanche, des performances dégradées et un momentum défavorable appellent à la vigilance.",
-    "Au cours actuel de 1 795 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 972 et 1 106 FCFA, soit environ 38 % à 46 % sous le cours actuel."
+    "Nous recommandons de conserver SETAO COTE D'IVOIRE. L'entreprise affiche une dynamique favorable. En revanche, des performances dégradées appellent à la vigilance.",
+    "Au cours actuel de 2 300 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 191 et 1 356 FCFA, soit environ 41 % à 48 % sous le cours actuel."
    ],
-   "score_global": 33.2,
-   "marge_categorie": 4.8,
+   "score_global": 41.8,
+   "marge_categorie": 3.8,
    "proche_seuil": true,
    "secteur_taille": 5,
    "secteur_repli_marche": false,
-   "liquidite_insuffisante": true,
-   "recommandation_en_attente_confirmation": true
+   "liquidite_insuffisante": false,
+   "recommandation_en_attente_confirmation": false
   },
   "STBC": {
    "scores": {
     "performances": 100,
-    "perspectives": 83,
+    "perspectives": 50,
     "remuneration": 67,
     "valorisation": 75
    },
    "libelles": {
     "performances": "Excellent",
-    "perspectives": "Excellent",
+    "perspectives": "Bon",
     "remuneration": "Bon",
     "valorisation": "Excellent"
    },
@@ -3297,17 +3297,17 @@
       "coul": "vert"
      },
      {
-      "txt": "Tendance de fond haussière (cours vs moyenne 12 mois).",
-      "coul": "vert"
+      "txt": "Tendance de fond baissière (cours vs moyenne 12 mois).",
+      "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de +7.7 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +2.6 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 8.90 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 9.34 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -3332,16 +3332,16 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    17813,
-    20270
+    17380,
+    19778
    ],
    "conclusion": [
     "Signal du jour : Acheter, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
-    "Nous recommandons de conserver SITAB COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
-    "Au cours actuel de 21 200 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 17 813 et 20 270 FCFA, soit environ 4 % à 16 % sous le cours actuel."
+    "Nous recommandons de conserver SITAB COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis.",
+    "Au cours actuel de 20 205 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 17 380 et 19 778 FCFA, soit environ 2 % à 14 % sous le cours actuel."
    ],
-   "score_global": 81.2,
-   "marge_categorie": 19.2,
+   "score_global": 73.0,
+   "marge_categorie": 11.0,
    "proche_seuil": false,
    "secteur_taille": 8,
    "secteur_repli_marche": false,
@@ -3382,13 +3382,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +18.6 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +14.5 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.88 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 6.09 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -3413,12 +3413,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    2355,
-    2680
+    2309,
+    2628
    ],
    "conclusion": [
     "Nous recommandons de conserver TOTALENERGIES MARKETING COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, des performances dégradées et une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 2 995 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 355 et 2 680 FCFA, soit environ 11 % à 21 % sous le cours actuel."
+    "Au cours actuel de 2 890 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 309 et 2 628 FCFA, soit environ 9 % à 20 % sous le cours actuel."
    ],
    "score_global": 43.8,
    "marge_categorie": 5.8,
@@ -3462,13 +3462,13 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +46.0 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +40.0 % (médiane du marché : +60.0 %).",
       "coul": "orange"
      }
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.48 % (médiane du marché : 4.29 %).",
+      "txt": "Rendement net d'IRVM de 5.72 % (médiane du marché : 4.43 %).",
       "coul": "vert"
      },
      {
@@ -3493,12 +3493,12 @@
    },
    "reco": "Conserver",
    "fourchette": [
-    2741,
-    3120
+    2676,
+    3045
    ],
    "conclusion": [
     "Nous recommandons de conserver TOTALENERGIES MARKETING SENEGAL. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, des performances dégradées et une valorisation exigeante appellent à la vigilance.",
-    "Au cours actuel de 3 650 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 741 et 3 120 FCFA, soit environ 15 % à 25 % sous le cours actuel."
+    "Au cours actuel de 3 500 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 676 et 3 045 FCFA, soit environ 13 % à 24 % sous le cours actuel."
    ],
    "score_global": 39.8,
    "marge_categorie": 1.8,
@@ -3538,7 +3538,7 @@
       "coul": "rouge"
      },
      {
-      "txt": "Performance sur 1 an de -7.7 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de -20.7 % (médiane du marché : +60.0 %).",
       "coul": "rouge"
      }
     ],
@@ -3603,7 +3603,7 @@
       "coul": "vert"
      },
      {
-      "txt": "Performance sur 1 an de +264.6 % (médiane du marché : +86.2 %).",
+      "txt": "Performance sur 1 an de +223.9 % (médiane du marché : +60.0 %).",
       "coul": "vert"
      }
     ],
@@ -3626,12 +3626,12 @@
    },
    "reco": "Vendre",
    "fourchette": [
-    1233,
-    1403
+    1133,
+    1289
    ],
    "conclusion": [
     "Nous recommandons de vendre UNIWAX COTE D'IVOIRE. L'entreprise affiche une dynamique favorable. Cette recommandation s'appuie sur des performances dégradées et une valorisation exigeante.",
-    "Au cours actuel de 2 060 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 233 et 1 403 FCFA, soit environ 32 % à 40 % sous le cours actuel."
+    "Au cours actuel de 1 830 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 133 et 1 289 FCFA, soit environ 30 % à 38 % sous le cours actuel."
    ],
    "score_global": 29.2,
    "marge_categorie": 8.8,
