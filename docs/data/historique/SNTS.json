@@ -874,19 +874,24 @@
    "date": "2026-12-02",
    "cours": 3945.0,
    "volume": 96043.0
+  },
+  {
+   "date": "2026-12-03",
+   "cours": 4095.0,
+   "volume": 40787.0
   }
  ],
  "seance": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "points": [
    {
-    "h": "13:11",
-    "cours": 3945.0,
-    "volume": 96043.0
+    "h": "12:00",
+    "cours": 4095.0,
+    "volume": 40787.0
    }
   ],
-  "veille": 3940.0,
-  "ouverture": 3750.0
+  "veille": 4090.0,
+  "ouverture": 4020.0
  },
  "dividendes": [
   {
