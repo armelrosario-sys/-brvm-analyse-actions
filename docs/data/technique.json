@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T22:40:19+00:00",
+ "maj": "2026-12-08T04:32:45+00:00",
  "note": "MM et RSI calcules uniquement sur cours quotidiens reellement collectes ; null tant que l'historique quotidien est insuffisant.",
  "valeurs": {
   "ABJC": {
