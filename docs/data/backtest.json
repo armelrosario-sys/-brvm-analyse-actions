@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-10T05:52:06+00:00",
+ "maj": "2026-12-11T07:43:37+00:00",
  "note": "Compare les recommandations 'Acheter' a un indice composite INTERNE (proxy pondere par le nombre de titres, reconstruit a partir des cours deja collectes par ce projet) - PAS l'indice officiel BRVM Composite, dont l'historique n'est pas telechargeable gratuitement en masse aupres de la BRVM (fourni uniquement sur demande). Les resultats ne deviennent statistiquement significatifs qu'apres plusieurs mois d'accumulation.",
  "horizons": {
   "30j": {
-   "nb_cas_exploitables": 97,
-   "taux_de_reussite_pct": 62.9,
-   "rendement_moyen_titre_pct": -10.97,
-   "rendement_moyen_proxy_pct": -36.88,
+   "nb_cas_exploitables": 91,
+   "taux_de_reussite_pct": 65.9,
+   "rendement_moyen_titre_pct": -11.47,
+   "rendement_moyen_proxy_pct": -39.77,
    "detail": [
     {
      "ticker": "BBGC",
@@ -62,14 +62,6 @@
      "date_observation": "2026-12-02",
      "rendement_titre_pct": -15.96,
      "rendement_proxy_pct": -9.94,
-     "a_bat_le_proxy": false
-    },
-    {
-     "ticker": "ETIT",
-     "date_reco": "2026-09-15",
-     "date_observation": "2026-10-15",
-     "rendement_titre_pct": -8.33,
-     "rendement_proxy_pct": 6.98,
      "a_bat_le_proxy": false
     },
     {
@@ -186,14 +178,6 @@
     },
     {
      "ticker": "SGBC",
-     "date_reco": "2026-09-15",
-     "date_observation": "2026-10-15",
-     "rendement_titre_pct": -0.01,
-     "rendement_proxy_pct": 6.98,
-     "a_bat_le_proxy": false
-    },
-    {
-     "ticker": "SGBC",
      "date_reco": "2026-09-16",
      "date_observation": "2026-10-16",
      "rendement_titre_pct": 1.3,
@@ -303,14 +287,6 @@
      "rendement_titre_pct": -5.13,
      "rendement_proxy_pct": -9.94,
      "a_bat_le_proxy": true
-    },
-    {
-     "ticker": "SLBC",
-     "date_reco": "2026-09-15",
-     "date_observation": "2026-10-15",
-     "rendement_titre_pct": 0.14,
-     "rendement_proxy_pct": 6.98,
-     "a_bat_le_proxy": false
     },
     {
      "ticker": "SLBC",
@@ -426,14 +402,6 @@
     },
     {
      "ticker": "SMBC",
-     "date_reco": "2026-09-15",
-     "date_observation": "2026-10-15",
-     "rendement_titre_pct": -16.13,
-     "rendement_proxy_pct": 6.98,
-     "a_bat_le_proxy": false
-    },
-    {
-     "ticker": "SMBC",
      "date_reco": "2026-09-16",
      "date_observation": "2026-10-16",
      "rendement_titre_pct": -16.29,
@@ -546,14 +514,6 @@
     },
     {
      "ticker": "SNTS",
-     "date_reco": "2026-09-15",
-     "date_observation": "2026-10-15",
-     "rendement_titre_pct": 11.99,
-     "rendement_proxy_pct": 6.98,
-     "a_bat_le_proxy": true
-    },
-    {
-     "ticker": "SNTS",
      "date_reco": "2026-09-16",
      "date_observation": "2026-10-16",
      "rendement_titre_pct": 12.59,
@@ -662,14 +622,6 @@
      "date_observation": "2026-12-02",
      "rendement_titre_pct": -10.85,
      "rendement_proxy_pct": -9.94,
-     "a_bat_le_proxy": false
-    },
-    {
-     "ticker": "SPHC",
-     "date_reco": "2026-09-15",
-     "date_observation": "2026-10-15",
-     "rendement_titre_pct": -8.31,
-     "rendement_proxy_pct": 6.98,
      "a_bat_le_proxy": false
     },
     {
