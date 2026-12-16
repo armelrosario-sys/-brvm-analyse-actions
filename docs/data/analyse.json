@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-15T12:08:06+00:00",
- "date_analyse": "15/12/2026",
+ "maj": "2026-12-16T07:25:34+00:00",
+ "date_analyse": "16/12/2026",
  "medianes": {
   "marche": {
    "per": 14.535,
@@ -12,6 +12,26 @@
    "var_1a": 62.67
   },
   "secteurs": {
+   "CB": {
+    "per": 11.89,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 7.875,
+    "dy_net": 5.535,
+    "dette_cp": null,
+    "taille": 8,
+    "repli_marche": false
+   },
+   "SPU": {
+    "per": 14.535,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 2,
+    "repli_marche": true
+   },
    "FIN": {
     "per": 13.67,
     "pbr": null,
@@ -21,6 +41,26 @@
     "dette_cp": null,
     "taille": 16,
     "repli_marche": false
+   },
+   "ENE": {
+    "per": 14.535,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 4,
+    "repli_marche": true
+   },
+   "TEL": {
+    "per": 14.535,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 3,
+    "repli_marche": true
    },
    "CD": {
     "per": 20.8,
@@ -41,46 +81,6 @@
     "dette_cp": null,
     "taille": 5,
     "repli_marche": false
-   },
-   "CB": {
-    "per": 11.89,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 7.875,
-    "dy_net": 5.535,
-    "dette_cp": null,
-    "taille": 8,
-    "repli_marche": false
-   },
-   "TEL": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 3,
-    "repli_marche": true
-   },
-   "ENE": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 4,
-    "repli_marche": true
-   },
-   "SPU": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 2,
-    "repli_marche": true
    }
   }
  },
