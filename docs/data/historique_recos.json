@@ -1,12 +1,7 @@
 {
- "maj": "2026-12-21T22:41:49+00:00",
+ "maj": "2026-12-22T20:57:29+00:00",
  "valeurs": {
   "ABJC": [
-   {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 68.8
-   },
    {
     "date": "2026-09-24",
     "reco": "Conserver",
@@ -299,6 +294,11 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 55.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 55.0
    }
@@ -598,14 +598,14 @@
     "date": "2026-12-21",
     "reco": "Acheter",
     "score_moyen": 66.7
+   },
+   {
+    "date": "2026-12-22",
+    "reco": "Acheter",
+    "score_moyen": 66.7
    }
   ],
   "BICB": [
-   {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 58.2
-   },
    {
     "date": "2026-09-24",
     "reco": "Conserver",
@@ -898,17 +898,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 58.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 58.2
    }
   ],
   "BICC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 72.8
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 72.8
@@ -1200,17 +1200,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 83.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 83.2
    }
   ],
   "BNBC": [
    {
-    "date": "2026-09-23",
-    "reco": "Vendre",
-    "score_moyen": 12.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Vendre",
     "score_moyen": 12.5
@@ -1502,17 +1502,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Vendre",
+    "score_moyen": 12.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Vendre",
     "score_moyen": 12.5
    }
   ],
   "BOAB": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 50.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 50.0
@@ -1804,17 +1804,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 50.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 50.0
    }
   ],
   "BOABF": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 54.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 54.0
@@ -2106,17 +2106,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 47.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 47.8
    }
   ],
   "BOAC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 87.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 87.5
@@ -2408,17 +2408,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 81.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 81.2
    }
   ],
   "BOAM": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 62.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 62.5
@@ -2710,17 +2710,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 66.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 66.5
    }
   ],
   "BOAN": [
    {
-    "date": "2026-09-23",
-    "reco": "Vendre",
-    "score_moyen": 33.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Vendre",
     "score_moyen": 33.5
@@ -3012,17 +3012,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Vendre",
+    "score_moyen": 29.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Vendre",
     "score_moyen": 29.2
    }
   ],
   "BOAS": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 83.2
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 83.2
@@ -3314,17 +3314,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 81.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 81.2
    }
   ],
   "CABC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 55.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 55.0
@@ -3616,17 +3616,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 55.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 55.0
    }
   ],
   "CBIBF": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 77.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 77.0
@@ -3918,17 +3918,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 77.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 77.0
    }
   ],
   "CFAC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 55.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 55.0
@@ -4220,17 +4220,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 55.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 55.0
    }
   ],
   "CIEC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 58.2
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 58.2
@@ -4522,17 +4522,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 64.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 64.5
    }
   ],
   "ECOC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 77.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 77.0
@@ -4824,17 +4824,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 68.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 68.8
    }
   ],
   "ETIT": [
    {
-    "date": "2026-09-23",
-    "reco": "Acheter",
-    "score_moyen": 62.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Acheter",
     "score_moyen": 62.5
@@ -5126,17 +5126,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Acheter",
+    "score_moyen": 62.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Acheter",
     "score_moyen": 62.5
    }
   ],
   "FTSC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 31.2
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 31.2
@@ -5428,17 +5428,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 31.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 31.2
    }
   ],
   "LNBB": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 41.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 41.5
@@ -5730,17 +5730,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 41.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 41.5
    }
   ],
   "NEIC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 55.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 55.0
@@ -6032,17 +6032,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 55.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 55.0
    }
   ],
   "NSBC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 66.8
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 66.8
@@ -6334,17 +6334,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 73.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 73.0
    }
   ],
   "NTLC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 47.8
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 47.8
@@ -6636,17 +6636,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 47.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 47.8
    }
   ],
   "ONTBF": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 56.2
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 56.2
@@ -6938,17 +6938,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 56.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 56.2
    }
   ],
   "ORAC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 66.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 66.5
@@ -7240,17 +7240,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 66.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 66.5
    }
   ],
   "ORGT": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 52.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 52.0
@@ -7542,17 +7542,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 45.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 45.8
    }
   ],
   "PALC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 48.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 48.0
@@ -7844,17 +7844,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 48.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 48.0
    }
   ],
   "PRSC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 50.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 50.0
@@ -8146,17 +8146,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 45.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 45.8
    }
   ],
   "SAFC": [
    {
-    "date": "2026-09-23",
-    "reco": "Vendre",
-    "score_moyen": 25.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Vendre",
     "score_moyen": 25.0
@@ -8448,17 +8448,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Vendre",
+    "score_moyen": 23.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Vendre",
     "score_moyen": 23.0
    }
   ],
   "SCRC": [
    {
-    "date": "2026-09-23",
-    "reco": "Vendre",
-    "score_moyen": 25.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Vendre",
     "score_moyen": 25.0
@@ -8750,17 +8750,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Vendre",
+    "score_moyen": 25.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Vendre",
     "score_moyen": 25.0
    }
   ],
   "SDCC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 52.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 52.0
@@ -9052,17 +9052,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 52.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 52.0
    }
   ],
   "SDSC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 33.2
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 33.2
@@ -9354,17 +9354,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 29.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 29.2
    }
   ],
   "SGBC": [
    {
-    "date": "2026-09-23",
-    "reco": "Acheter",
-    "score_moyen": 72.8
-   },
-   {
     "date": "2026-09-24",
     "reco": "Acheter",
     "score_moyen": 72.8
@@ -9656,17 +9656,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 66.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 66.5
    }
   ],
   "SHEC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 58.2
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 58.2
@@ -9958,17 +9958,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 58.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 58.2
    }
   ],
   "SIBC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 77.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 77.0
@@ -10260,17 +10260,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 72.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 72.8
    }
   ],
   "SIVC": [
    {
-    "date": "2026-09-23",
-    "reco": "Vendre",
-    "score_moyen": 37.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Vendre",
     "score_moyen": 37.5
@@ -10562,17 +10562,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Vendre",
+    "score_moyen": 29.2
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Vendre",
     "score_moyen": 29.2
    }
   ],
   "SLBC": [
    {
-    "date": "2026-09-23",
-    "reco": "Acheter",
-    "score_moyen": 89.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Acheter",
     "score_moyen": 89.5
@@ -10864,17 +10864,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Acheter",
+    "score_moyen": 89.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Acheter",
     "score_moyen": 89.5
    }
   ],
   "SMBC": [
    {
-    "date": "2026-09-23",
-    "reco": "Acheter",
-    "score_moyen": 66.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Acheter",
     "score_moyen": 66.5
@@ -11166,17 +11166,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Acheter",
+    "score_moyen": 70.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Acheter",
     "score_moyen": 70.8
    }
   ],
   "SNTS": [
    {
-    "date": "2026-09-23",
-    "reco": "Acheter",
-    "score_moyen": 79.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Acheter",
     "score_moyen": 79.0
@@ -11468,17 +11468,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Acheter",
+    "score_moyen": 62.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Acheter",
     "score_moyen": 62.5
    }
   ],
   "SOGC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 54.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 58.2
@@ -11770,17 +11770,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 54.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 54.0
    }
   ],
   "SPHC": [
    {
-    "date": "2026-09-23",
-    "reco": "Acheter",
-    "score_moyen": 70.8
-   },
-   {
     "date": "2026-09-24",
     "reco": "Acheter",
     "score_moyen": 79.0
@@ -12072,17 +12072,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Acheter",
+    "score_moyen": 79.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Acheter",
     "score_moyen": 79.0
    }
   ],
   "STAC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 41.8
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 41.8
@@ -12374,17 +12374,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 41.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 41.8
    }
   ],
   "STBC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 73.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 81.2
@@ -12676,17 +12676,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 66.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 66.8
    }
   ],
   "TTLC": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 43.8
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 43.8
@@ -12978,17 +12978,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 43.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 43.8
    }
   ],
   "TTLS": [
    {
-    "date": "2026-09-23",
-    "reco": "Conserver",
-    "score_moyen": 46.0
-   },
-   {
     "date": "2026-09-24",
     "reco": "Conserver",
     "score_moyen": 46.0
@@ -13280,17 +13280,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Conserver",
+    "score_moyen": 39.8
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Conserver",
     "score_moyen": 39.8
    }
   ],
   "UNLC": [
    {
-    "date": "2026-09-23",
-    "reco": "Vendre",
-    "score_moyen": 12.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Vendre",
     "score_moyen": 12.5
@@ -13582,17 +13582,17 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Vendre",
+    "score_moyen": 0.0
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Vendre",
     "score_moyen": 0.0
    }
   ],
   "UNXC": [
    {
-    "date": "2026-09-23",
-    "reco": "Vendre",
-    "score_moyen": 35.5
-   },
-   {
     "date": "2026-09-24",
     "reco": "Vendre",
     "score_moyen": 35.5
@@ -13884,6 +13884,11 @@
    },
    {
     "date": "2026-12-21",
+    "reco": "Vendre",
+    "score_moyen": 35.5
+   },
+   {
+    "date": "2026-12-22",
     "reco": "Vendre",
     "score_moyen": 35.5
    }
