@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-23T20:50:35+00:00",
- "date_analyse": "23/12/2026",
+ "maj": "2026-12-25T20:45:00+00:00",
+ "date_analyse": "25/12/2026",
  "medianes": {
   "marche": {
    "per": 14.535,
@@ -12,26 +12,6 @@
    "var_1a": 62.67
   },
   "secteurs": {
-   "CD": {
-    "per": 23.02,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 4.66,
-    "dy_net": 5.01,
-    "dette_cp": null,
-    "taille": 7,
-    "repli_marche": false
-   },
-   "TEL": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 3,
-    "repli_marche": true
-   },
    "ENE": {
     "per": 14.535,
     "pbr": null,
@@ -50,6 +30,36 @@
     "dy_net": 5.49,
     "dette_cp": null,
     "taille": 5,
+    "repli_marche": false
+   },
+   "TEL": {
+    "per": 14.535,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 3,
+    "repli_marche": true
+   },
+   "SPU": {
+    "per": 14.535,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 2,
+    "repli_marche": true
+   },
+   "CD": {
+    "per": 23.02,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 4.66,
+    "dy_net": 5.01,
+    "dette_cp": null,
+    "taille": 7,
     "repli_marche": false
    },
    "FIN": {
@@ -71,16 +81,6 @@
     "dette_cp": null,
     "taille": 8,
     "repli_marche": false
-   },
-   "SPU": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 2,
-    "repli_marche": true
    }
   }
  },
