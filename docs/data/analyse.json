@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T00:15:41+00:00",
+ "maj": "2026-12-29T21:53:17+00:00",
  "date_analyse": "29/12/2026",
  "medianes": {
   "marche": {
@@ -12,44 +12,24 @@
    "var_1a": 62.67
   },
   "secteurs": {
-   "FIN": {
-    "per": 12.665,
+   "CD": {
+    "per": 22.62,
     "pbr": null,
     "roe": null,
-    "marge_nette": 37.965,
-    "dy_net": 4.234999999999999,
+    "marge_nette": 4.66,
+    "dy_net": 5.01,
     "dette_cp": null,
-    "taille": 16,
+    "taille": 7,
     "repli_marche": false
    },
-   "SPU": {
-    "per": 14.25,
+   "CB": {
+    "per": 11.665,
     "pbr": null,
     "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
+    "marge_nette": 7.875,
+    "dy_net": 5.535,
     "dette_cp": null,
-    "taille": 2,
-    "repli_marche": true
-   },
-   "TEL": {
-    "per": 14.25,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 3,
-    "repli_marche": true
-   },
-   "IND": {
-    "per": 41.77,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 1.45,
-    "dy_net": 5.49,
-    "dette_cp": null,
-    "taille": 5,
+    "taille": 8,
     "repli_marche": false
    },
    "ENE": {
@@ -62,25 +42,45 @@
     "taille": 4,
     "repli_marche": true
    },
-   "CB": {
-    "per": 11.665,
+   "SPU": {
+    "per": 14.25,
     "pbr": null,
     "roe": null,
-    "marge_nette": 7.875,
-    "dy_net": 5.535,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
     "dette_cp": null,
-    "taille": 8,
+    "taille": 2,
+    "repli_marche": true
+   },
+   "IND": {
+    "per": 41.77,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 1.45,
+    "dy_net": 5.49,
+    "dette_cp": null,
+    "taille": 5,
     "repli_marche": false
    },
-   "CD": {
-    "per": 22.62,
+   "FIN": {
+    "per": 12.665,
     "pbr": null,
     "roe": null,
-    "marge_nette": 4.66,
-    "dy_net": 5.01,
+    "marge_nette": 37.965,
+    "dy_net": 4.234999999999999,
     "dette_cp": null,
-    "taille": 7,
+    "taille": 16,
     "repli_marche": false
+   },
+   "TEL": {
+    "per": 14.25,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 3,
+    "repli_marche": true
    }
   }
  },
