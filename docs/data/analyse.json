@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-25T20:45:00+00:00",
- "date_analyse": "25/12/2026",
+ "maj": "2026-12-29T00:15:41+00:00",
+ "date_analyse": "29/12/2026",
  "medianes": {
   "marche": {
-   "per": 14.535,
+   "per": 14.25,
    "pbr": null,
    "roe": null,
    "marge_nette": 10.515,
@@ -12,58 +12,8 @@
    "var_1a": 62.67
   },
   "secteurs": {
-   "ENE": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 4,
-    "repli_marche": true
-   },
-   "IND": {
-    "per": 45.1,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 1.45,
-    "dy_net": 5.49,
-    "dette_cp": null,
-    "taille": 5,
-    "repli_marche": false
-   },
-   "TEL": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 3,
-    "repli_marche": true
-   },
-   "SPU": {
-    "per": 14.535,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
-    "dette_cp": null,
-    "taille": 2,
-    "repli_marche": true
-   },
-   "CD": {
-    "per": 23.02,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 4.66,
-    "dy_net": 5.01,
-    "dette_cp": null,
-    "taille": 7,
-    "repli_marche": false
-   },
    "FIN": {
-    "per": 12.74,
+    "per": 12.665,
     "pbr": null,
     "roe": null,
     "marge_nette": 37.965,
@@ -72,14 +22,64 @@
     "taille": 16,
     "repli_marche": false
    },
+   "SPU": {
+    "per": 14.25,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 2,
+    "repli_marche": true
+   },
+   "TEL": {
+    "per": 14.25,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 3,
+    "repli_marche": true
+   },
+   "IND": {
+    "per": 41.77,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 1.45,
+    "dy_net": 5.49,
+    "dette_cp": null,
+    "taille": 5,
+    "repli_marche": false
+   },
+   "ENE": {
+    "per": 14.25,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.58,
+    "dette_cp": null,
+    "taille": 4,
+    "repli_marche": true
+   },
    "CB": {
-    "per": 11.615,
+    "per": 11.665,
     "pbr": null,
     "roe": null,
     "marge_nette": 7.875,
     "dy_net": 5.535,
     "dette_cp": null,
     "taille": 8,
+    "repli_marche": false
+   },
+   "CD": {
+    "per": 22.62,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 4.66,
+    "dy_net": 5.01,
+    "dette_cp": null,
+    "taille": 7,
     "repli_marche": false
    }
   }
@@ -139,11 +139,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 23.0x contre 23.0x en médiane sectorielle.",
+      "txt": "PER de 22.6x contre 22.6x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 23.0x contre une médiane historique propre de 15.2x.",
+      "txt": "PER actuel de 22.6x contre une médiane historique propre de 15.2x.",
       "coul": "rouge"
      }
     ]
@@ -271,11 +271,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 16.7x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 17.0x contre 12.7x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 16.7x contre une médiane historique propre de 10.0x.",
+      "txt": "PER actuel de 17.0x contre une médiane historique propre de 10.0x.",
       "coul": "rouge"
      }
     ]
@@ -351,11 +351,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 12.6x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 12.3x contre 12.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 12.6x contre une médiane historique propre de 10.7x.",
+      "txt": "PER actuel de 12.3x contre une médiane historique propre de 10.7x.",
       "coul": "orange"
      }
     ]
@@ -424,11 +424,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 526.7x contre 23.0x en médiane sectorielle.",
+      "txt": "PER de 538.6x contre 22.6x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 526.7x contre une médiane historique propre de 88.1x.",
+      "txt": "PER actuel de 538.6x contre une médiane historique propre de 88.1x.",
       "coul": "rouge"
      }
     ]
@@ -501,11 +501,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 16.5x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 16.3x contre 12.7x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 16.5x contre une médiane historique propre de 7.6x.",
+      "txt": "PER actuel de 16.3x contre une médiane historique propre de 7.6x.",
       "coul": "rouge"
      }
     ]
@@ -581,11 +581,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 17.3x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 17.1x contre 12.7x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 17.3x contre une médiane historique propre de 5.9x.",
+      "txt": "PER actuel de 17.1x contre une médiane historique propre de 5.9x.",
       "coul": "rouge"
      }
     ]
@@ -661,11 +661,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 12.6x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 12.4x contre 12.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 12.6x contre une médiane historique propre de 7.3x.",
+      "txt": "PER actuel de 12.4x contre une médiane historique propre de 7.3x.",
       "coul": "rouge"
      }
     ]
@@ -821,11 +821,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 218.5x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 228.7x contre 12.7x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 218.5x contre une médiane historique propre de 7.8x.",
+      "txt": "PER actuel de 228.7x contre une médiane historique propre de 7.8x.",
       "coul": "rouge"
      }
     ]
@@ -979,11 +979,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 8.2x contre 45.1x en médiane sectorielle.",
+      "txt": "PER de 8.7x contre 41.8x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 8.2x contre une médiane historique propre de 6.1x.",
+      "txt": "PER actuel de 8.7x contre une médiane historique propre de 6.1x.",
       "coul": "rouge"
      }
     ]
@@ -1060,11 +1060,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 13.4x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 12.2x contre 12.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 13.4x contre une médiane historique propre de 5.3x.",
+      "txt": "PER actuel de 12.2x contre une médiane historique propre de 5.3x.",
       "coul": "rouge"
      }
     ]
@@ -1140,11 +1140,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 25.5x contre 23.0x en médiane sectorielle.",
+      "txt": "PER de 25.4x contre 22.6x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 25.5x contre une médiane historique propre de 26.0x.",
+      "txt": "PER actuel de 25.4x contre une médiane historique propre de 26.0x.",
       "coul": "orange"
      }
     ]
@@ -1172,13 +1172,13 @@
     "performances": 50,
     "perspectives": 100,
     "remuneration": 83,
-    "valorisation": 25
+    "valorisation": 0
    },
    "libelles": {
     "performances": "Bon",
     "perspectives": "Excellent",
     "remuneration": "Excellent",
-    "valorisation": "Mitigé"
+    "valorisation": "Mauvais"
    },
    "pastilles": {
     "performances": [
@@ -1221,11 +1221,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 17.1x contre 14.5x en médiane sectorielle.",
-      "coul": "orange"
+      "txt": "PER de 17.9x contre 14.2x en médiane sectorielle.",
+      "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 17.1x contre une médiane historique propre de 12.4x.",
+      "txt": "PER actuel de 17.9x contre une médiane historique propre de 12.4x.",
       "coul": "rouge"
      }
     ]
@@ -1239,8 +1239,8 @@
     "Nous recommandons de conserver CIE COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
     "Au cours actuel de 4 480 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 3 213 et 3 656 FCFA, soit environ 18 % à 28 % sous le cours actuel."
    ],
-   "score_global": 64.5,
-   "marge_categorie": 2.5,
+   "score_global": 58.2,
+   "marge_categorie": 3.8,
    "proche_seuil": true,
    "secteur_taille": 2,
    "secteur_repli_marche": true,
@@ -1252,13 +1252,13 @@
     "performances": 100,
     "perspectives": 50,
     "remuneration": 100,
-    "valorisation": 25
+    "valorisation": 50
    },
    "libelles": {
     "performances": "Excellent",
     "perspectives": "Bon",
     "remuneration": "Excellent",
-    "valorisation": "Mitigé"
+    "valorisation": "Bon"
    },
    "pastilles": {
     "performances": [
@@ -1301,12 +1301,12 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 12.1x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 11.9x contre 12.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 12.1x contre une médiane historique propre de 10.0x.",
-      "coul": "rouge"
+      "txt": "PER actuel de 11.9x contre une médiane historique propre de 10.0x.",
+      "coul": "orange"
      }
     ]
    },
@@ -1316,16 +1316,17 @@
     12615
    ],
    "conclusion": [
-    "Nous recommandons de conserver ECOBANK COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis. En revanche, une valorisation exigeante appellent à la vigilance.",
+    "Signal du jour : Acheter, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
+    "Nous recommandons de conserver ECOBANK COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis.",
     "Au cours actuel de 14 000 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 11 086 et 12 615 FCFA, soit environ 10 % à 21 % sous le cours actuel."
    ],
-   "score_global": 68.8,
-   "marge_categorie": 6.8,
+   "score_global": 75.0,
+   "marge_categorie": 13.0,
    "proche_seuil": false,
    "secteur_taille": 16,
    "secteur_repli_marche": false,
    "liquidite_insuffisante": false,
-   "recommandation_en_attente_confirmation": false
+   "recommandation_en_attente_confirmation": true
   },
   "ETIT": {
    "scores": {
@@ -1381,11 +1382,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 4.7x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 5.0x contre 12.7x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 4.7x contre une médiane historique propre de 1.3x.",
+      "txt": "PER actuel de 5.0x contre une médiane historique propre de 1.3x.",
       "coul": "rouge"
      }
     ]
@@ -1457,11 +1458,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 45.1x contre 45.1x en médiane sectorielle.",
+      "txt": "PER de 41.8x contre 41.8x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 45.1x contre une médiane historique propre de 6.7x.",
+      "txt": "PER actuel de 41.8x contre une médiane historique propre de 6.7x.",
       "coul": "rouge"
      }
     ]
@@ -1536,7 +1537,7 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 15.8x contre 23.0x en médiane sectorielle.",
+      "txt": "PER de 15.8x contre 22.6x en médiane sectorielle.",
       "coul": "vert"
      },
      {
@@ -1567,13 +1568,13 @@
     "performances": 100,
     "perspectives": 67,
     "remuneration": 83,
-    "valorisation": 50
+    "valorisation": 75
    },
    "libelles": {
     "performances": "Excellent",
     "perspectives": "Bon",
     "remuneration": "Excellent",
-    "valorisation": "Bon"
+    "valorisation": "Excellent"
    },
    "pastilles": {
     "performances": [
@@ -1616,12 +1617,12 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 10.7x contre 23.0x en médiane sectorielle.",
+      "txt": "PER de 10.0x contre 22.6x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 10.7x contre une médiane historique propre de 8.5x.",
-      "coul": "rouge"
+      "txt": "PER actuel de 10.0x contre une médiane historique propre de 8.5x.",
+      "coul": "orange"
      }
     ]
    },
@@ -1697,11 +1698,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 9.8x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 9.7x contre 12.7x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 9.8x contre une médiane historique propre de 5.4x.",
+      "txt": "PER actuel de 9.7x contre une médiane historique propre de 5.4x.",
       "coul": "rouge"
      }
     ]
@@ -1778,11 +1779,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 13.3x contre 11.6x en médiane sectorielle.",
+      "txt": "PER de 13.8x contre 11.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 13.3x contre une médiane historique propre de 12.5x.",
+      "txt": "PER actuel de 13.8x contre une médiane historique propre de 12.5x.",
       "coul": "orange"
      }
     ]
@@ -1858,11 +1859,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 11.8x contre 14.5x en médiane sectorielle.",
+      "txt": "PER de 11.9x contre 14.2x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 11.8x contre une médiane historique propre de 8.2x.",
+      "txt": "PER actuel de 11.9x contre une médiane historique propre de 8.2x.",
       "coul": "rouge"
      }
     ]
@@ -1889,13 +1890,13 @@
     "performances": 75,
     "perspectives": 83,
     "remuneration": 83,
-    "valorisation": 25
+    "valorisation": 0
    },
    "libelles": {
     "performances": "Excellent",
     "perspectives": "Excellent",
     "remuneration": "Excellent",
-    "valorisation": "Mitigé"
+    "valorisation": "Mauvais"
    },
    "pastilles": {
     "performances": [
@@ -1938,11 +1939,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 17.8x contre 14.5x en médiane sectorielle.",
-      "coul": "orange"
+      "txt": "PER de 17.9x contre 14.2x en médiane sectorielle.",
+      "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 17.8x contre une médiane historique propre de 13.8x.",
+      "txt": "PER actuel de 17.9x contre une médiane historique propre de 13.8x.",
       "coul": "rouge"
      }
     ]
@@ -1956,8 +1957,8 @@
     "Nous recommandons de conserver ORANGE COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
     "Au cours actuel de 20 000 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 15 390 et 17 512 FCFA, soit environ 12 % à 23 % sous le cours actuel."
    ],
-   "score_global": 66.5,
-   "marge_categorie": 4.5,
+   "score_global": 60.2,
+   "marge_categorie": 1.8,
    "proche_seuil": true,
    "secteur_taille": 3,
    "secteur_repli_marche": true,
@@ -2010,11 +2011,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 8.4x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 8.3x contre 12.7x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 8.4x contre une médiane historique propre de 10.4x.",
+      "txt": "PER actuel de 8.3x contre une médiane historique propre de 10.4x.",
       "coul": "vert"
      }
     ]
@@ -2090,7 +2091,7 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 7.5x contre 11.6x en médiane sectorielle.",
+      "txt": "PER de 7.5x contre 11.7x en médiane sectorielle.",
       "coul": "vert"
      },
      {
@@ -2170,11 +2171,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 16.6x contre 23.0x en médiane sectorielle.",
+      "txt": "PER de 14.7x contre 22.6x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 16.6x contre une médiane historique propre de 10.7x.",
+      "txt": "PER actuel de 14.7x contre une médiane historique propre de 10.7x.",
       "coul": "rouge"
      }
     ]
@@ -2238,11 +2239,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 43.2x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 42.5x contre 12.7x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 43.2x contre une médiane historique propre de 43.6x.",
+      "txt": "PER actuel de 42.5x contre une médiane historique propre de 43.6x.",
       "coul": "orange"
      }
     ]
@@ -2303,11 +2304,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 9.8x contre 11.6x en médiane sectorielle.",
+      "txt": "PER de 9.1x contre 11.7x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 9.8x contre une médiane historique propre de 7.6x.",
+      "txt": "PER actuel de 9.1x contre une médiane historique propre de 7.6x.",
       "coul": "rouge"
      }
     ]
@@ -2383,11 +2384,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 21.7x contre 14.5x en médiane sectorielle.",
+      "txt": "PER de 21.2x contre 14.2x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 21.7x contre une médiane historique propre de 9.4x.",
+      "txt": "PER actuel de 21.2x contre une médiane historique propre de 9.4x.",
       "coul": "rouge"
      }
     ]
@@ -2463,11 +2464,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 139.4x contre 45.1x en médiane sectorielle.",
+      "txt": "PER de 166.4x contre 41.8x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 139.4x contre une médiane historique propre de 4.6x.",
+      "txt": "PER actuel de 166.4x contre une médiane historique propre de 4.6x.",
       "coul": "rouge"
      }
     ]
@@ -2542,11 +2543,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 11.4x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 10.8x contre 12.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 11.4x contre une médiane historique propre de 6.7x.",
+      "txt": "PER actuel de 10.8x contre une médiane historique propre de 6.7x.",
       "coul": "rouge"
      }
     ]
@@ -2622,11 +2623,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 20.3x contre 14.5x en médiane sectorielle.",
+      "txt": "PER de 19.3x contre 14.2x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 20.3x contre une médiane historique propre de 14.0x.",
+      "txt": "PER actuel de 19.3x contre une médiane historique propre de 14.0x.",
       "coul": "rouge"
      }
     ]
@@ -2702,11 +2703,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 12.6x contre 12.7x en médiane sectorielle.",
+      "txt": "PER de 12.9x contre 12.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 12.6x contre une médiane historique propre de 8.6x.",
+      "txt": "PER actuel de 12.9x contre une médiane historique propre de 8.6x.",
       "coul": "rouge"
      }
     ]
@@ -2774,11 +2775,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 72.3x contre 45.1x en médiane sectorielle.",
+      "txt": "PER de 72.8x contre 41.8x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 72.3x contre une médiane historique propre de 10.8x.",
+      "txt": "PER actuel de 72.8x contre une médiane historique propre de 10.8x.",
       "coul": "rouge"
      }
     ]
@@ -2851,11 +2852,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 14.4x contre 11.6x en médiane sectorielle.",
+      "txt": "PER de 13.5x contre 11.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 14.4x contre une médiane historique propre de 16.1x.",
+      "txt": "PER actuel de 13.5x contre une médiane historique propre de 16.1x.",
       "coul": "vert"
      }
     ]
@@ -2931,11 +2932,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 10.4x contre 14.5x en médiane sectorielle.",
+      "txt": "PER de 10.1x contre 14.2x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 10.4x contre une médiane historique propre de 8.1x.",
+      "txt": "PER actuel de 10.1x contre une médiane historique propre de 8.1x.",
       "coul": "rouge"
      }
     ]
@@ -3011,7 +3012,7 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 9.7x contre 14.5x en médiane sectorielle.",
+      "txt": "PER de 9.7x contre 14.2x en médiane sectorielle.",
       "coul": "vert"
      },
      {
@@ -3091,11 +3092,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 13.1x contre 11.6x en médiane sectorielle.",
+      "txt": "PER de 13.8x contre 11.7x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 13.1x contre une médiane historique propre de 13.1x.",
+      "txt": "PER actuel de 13.8x contre une médiane historique propre de 13.1x.",
       "coul": "orange"
      }
     ]
@@ -3171,11 +3172,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 7.8x contre 11.6x en médiane sectorielle.",
+      "txt": "PER de 7.7x contre 11.7x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 7.8x contre une médiane historique propre de 9.6x.",
+      "txt": "PER actuel de 7.7x contre une médiane historique propre de 9.6x.",
       "coul": "vert"
      }
     ]
@@ -3239,11 +3240,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 25.8x contre 45.1x en médiane sectorielle.",
+      "txt": "PER de 27.7x contre 41.8x en médiane sectorielle.",
       "coul": "vert"
      },
      {
-      "txt": "PER actuel de 25.8x contre une médiane historique propre de 5.3x.",
+      "txt": "PER actuel de 27.7x contre une médiane historique propre de 5.3x.",
       "coul": "rouge"
      }
     ]
@@ -3270,13 +3271,13 @@
     "performances": 100,
     "perspectives": 50,
     "remuneration": 67,
-    "valorisation": 50
+    "valorisation": 75
    },
    "libelles": {
     "performances": "Excellent",
     "perspectives": "Bon",
     "remuneration": "Bon",
-    "valorisation": "Bon"
+    "valorisation": "Excellent"
    },
    "pastilles": {
     "performances": [
@@ -3319,11 +3320,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 10.1x contre 11.6x en médiane sectorielle.",
-      "coul": "orange"
+      "txt": "PER de 9.8x contre 11.7x en médiane sectorielle.",
+      "coul": "vert"
      },
      {
-      "txt": "PER actuel de 10.1x contre une médiane historique propre de 9.7x.",
+      "txt": "PER actuel de 9.8x contre une médiane historique propre de 9.7x.",
       "coul": "orange"
      }
     ]
@@ -3338,9 +3339,9 @@
     "Nous recommandons de conserver SITAB COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis.",
     "Au cours actuel de 20 495 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 17 506 et 19 921 FCFA, soit environ 3 % à 15 % sous le cours actuel."
    ],
-   "score_global": 66.8,
-   "marge_categorie": 4.8,
-   "proche_seuil": true,
+   "score_global": 73.0,
+   "marge_categorie": 11.0,
+   "proche_seuil": false,
    "secteur_taille": 8,
    "secteur_repli_marche": false,
    "liquidite_insuffisante": false,
@@ -3351,13 +3352,13 @@
     "performances": 0,
     "perspectives": 83,
     "remuneration": 67,
-    "valorisation": 25
+    "valorisation": 0
    },
    "libelles": {
     "performances": "Mauvais",
     "perspectives": "Excellent",
     "remuneration": "Bon",
-    "valorisation": "Mitigé"
+    "valorisation": "Mauvais"
    },
    "pastilles": {
     "performances": [
@@ -3400,12 +3401,12 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 18.3x contre 14.5x en médiane sectorielle.",
+      "txt": "PER de 20.4x contre 14.2x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 18.3x contre une médiane historique propre de 16.8x.",
-      "coul": "orange"
+      "txt": "PER actuel de 20.4x contre une médiane historique propre de 16.8x.",
+      "coul": "rouge"
      }
     ]
    },
@@ -3415,16 +3416,17 @@
     2583
    ],
    "conclusion": [
+    "Signal du jour : Vendre, non encore confirmé (la recommandation ne change qu'après 2 séances consécutives dans le même sens).",
     "Nous recommandons de conserver TOTALENERGIES MARKETING COTE D'IVOIRE. L'entreprise affiche un dividende bien assis et une dynamique favorable. En revanche, des performances dégradées et une valorisation exigeante appellent à la vigilance.",
     "Au cours actuel de 2 800 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 270 et 2 583 FCFA, soit environ 8 % à 19 % sous le cours actuel."
    ],
-   "score_global": 43.8,
-   "marge_categorie": 5.8,
-   "proche_seuil": false,
+   "score_global": 37.5,
+   "marge_categorie": 0.5,
+   "proche_seuil": true,
    "secteur_taille": 4,
    "secteur_repli_marche": true,
    "liquidite_insuffisante": false,
-   "recommandation_en_attente_confirmation": false
+   "recommandation_en_attente_confirmation": true
   },
   "TTLS": {
    "scores": {
@@ -3480,11 +3482,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 18.3x contre 14.5x en médiane sectorielle.",
+      "txt": "PER de 18.0x contre 14.2x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 18.3x contre une médiane historique propre de 14.1x.",
+      "txt": "PER actuel de 18.0x contre une médiane historique propre de 14.1x.",
       "coul": "rouge"
      }
     ]
@@ -3548,11 +3550,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 597.0x contre 11.6x en médiane sectorielle.",
+      "txt": "PER de 641.7x contre 11.7x en médiane sectorielle.",
       "coul": "rouge"
      },
      {
-      "txt": "PER actuel de 597.0x contre une médiane historique propre de 112.5x.",
+      "txt": "PER actuel de 641.7x contre une médiane historique propre de 112.5x.",
       "coul": "rouge"
      }
     ]
@@ -3613,11 +3615,11 @@
     ],
     "valorisation": [
      {
-      "txt": "PER de 25.7x contre 23.0x en médiane sectorielle.",
+      "txt": "PER de 25.2x contre 22.6x en médiane sectorielle.",
       "coul": "orange"
      },
      {
-      "txt": "PER actuel de 25.7x contre une médiane historique propre de 11.5x.",
+      "txt": "PER actuel de 25.2x contre une médiane historique propre de 11.5x.",
       "coul": "rouge"
      }
     ]
