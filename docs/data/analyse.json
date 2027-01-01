@@ -1,46 +1,36 @@
 {
- "maj": "2026-12-31T21:28:51+00:00",
- "date_analyse": "31/12/2026",
+ "maj": "2027-01-01T21:46:13+00:00",
+ "date_analyse": "01/01/2027",
  "medianes": {
   "marche": {
    "per": 14.25,
    "pbr": null,
    "roe": null,
    "marge_nette": 10.515,
-   "dy_net": 4.58,
+   "dy_net": 4.49,
    "dette_cp": null,
    "var_1a": 62.67
   },
   "secteurs": {
+   "TEL": {
+    "per": 14.25,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 10.515,
+    "dy_net": 4.49,
+    "dette_cp": null,
+    "taille": 3,
+    "repli_marche": true
+   },
    "SPU": {
     "per": 14.25,
     "pbr": null,
     "roe": null,
     "marge_nette": 10.515,
-    "dy_net": 4.58,
+    "dy_net": 4.49,
     "dette_cp": null,
     "taille": 2,
     "repli_marche": true
-   },
-   "CD": {
-    "per": 22.62,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 4.66,
-    "dy_net": 5.01,
-    "dette_cp": null,
-    "taille": 7,
-    "repli_marche": false
-   },
-   "FIN": {
-    "per": 12.665,
-    "pbr": null,
-    "roe": null,
-    "marge_nette": 37.965,
-    "dy_net": 4.234999999999999,
-    "dette_cp": null,
-    "taille": 16,
-    "repli_marche": false
    },
    "IND": {
     "per": 41.77,
@@ -52,14 +42,24 @@
     "taille": 5,
     "repli_marche": false
    },
-   "TEL": {
+   "CD": {
+    "per": 22.62,
+    "pbr": null,
+    "roe": null,
+    "marge_nette": 4.66,
+    "dy_net": 4.49,
+    "dette_cp": null,
+    "taille": 7,
+    "repli_marche": false
+   },
+   "ENE": {
     "per": 14.25,
     "pbr": null,
     "roe": null,
     "marge_nette": 10.515,
-    "dy_net": 4.58,
+    "dy_net": 4.49,
     "dette_cp": null,
-    "taille": 3,
+    "taille": 4,
     "repli_marche": true
    },
    "CB": {
@@ -72,15 +72,15 @@
     "taille": 8,
     "repli_marche": false
    },
-   "ENE": {
-    "per": 14.25,
+   "FIN": {
+    "per": 12.665,
     "pbr": null,
     "roe": null,
-    "marge_nette": 10.515,
-    "dy_net": 4.58,
+    "marge_nette": 37.965,
+    "dy_net": 4.234999999999999,
     "dette_cp": null,
-    "taille": 4,
-    "repli_marche": true
+    "taille": 16,
+    "repli_marche": false
    }
   }
  },
@@ -125,16 +125,8 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 6.63 % (médiane du marché : 4.58 %).",
-      "coul": "vert"
-     },
-     {
       "txt": "Dividende versé sur 3 des 5 derniers exercices.",
       "coul": "orange"
-     },
-     {
-      "txt": "Taux de distribution de 167 % du bénéfice.",
-      "coul": "rouge"
      }
     ],
     "valorisation": [
@@ -156,7 +148,7 @@
    "conclusion": [
     "Recommandation plafonnée à \"Conserver\" : ce titre fait partie des 20 % les moins échangés du marché (risque de ne pas pouvoir exécuter un ordre dans de bonnes conditions), indépendamment de la qualité de ses fondamentaux.",
     "Nous recommandons de conserver SERVAIR ABIDJAN  COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et une dynamique favorable. En revanche, une valorisation exigeante appellent à la vigilance.",
-    "Attention : le dernier dividende (206 FCFA par action) représente 167 % du bénéfice — un versement exceptionnel, vraisemblablement non reconductible, qui ne doit pas être interprété comme un rendement récurrent. Au cours actuel de 2 800 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 035 et 2 316 FCFA, soit environ 17 % à 27 % sous le cours actuel."
+    "Au cours actuel de 2 800 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 035 et 2 316 FCFA, soit environ 17 % à 27 % sous le cours actuel."
    ],
    "score_global": 55,
    "marge_categorie": 7,
@@ -257,7 +249,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.14 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.14 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -337,7 +329,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.72 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.72 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -487,7 +479,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 6.22 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 6.22 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -567,7 +559,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.58 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 4.58 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -647,7 +639,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.67 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 4.67 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -727,7 +719,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.00 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 5.00 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -807,7 +799,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.47 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 4.47 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -885,7 +877,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.13 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 5.13 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -965,7 +957,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.49 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 5.49 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -1046,7 +1038,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.75 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 2.75 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -1126,7 +1118,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 0.51 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 0.51 % (médiane du marché : 4.49 %).",
       "coul": "rouge"
      },
      {
@@ -1207,7 +1199,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.18 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.18 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -1287,7 +1279,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.02 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 5.02 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -1368,7 +1360,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 1.66 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 1.66 % (médiane du marché : 4.49 %).",
       "coul": "rouge"
      },
      {
@@ -1444,7 +1436,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 103.25 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 103.25 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -1523,7 +1515,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 6.78 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 6.78 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -1567,13 +1559,13 @@
    "scores": {
     "performances": 100,
     "perspectives": 67,
-    "remuneration": 83,
+    "remuneration": 50,
     "valorisation": 75
    },
    "libelles": {
     "performances": "Excellent",
     "perspectives": "Bon",
-    "remuneration": "Excellent",
+    "remuneration": "Bon",
     "valorisation": "Excellent"
    },
    "pastilles": {
@@ -1603,16 +1595,8 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.01 % (médiane du marché : 4.58 %).",
-      "coul": "vert"
-     },
-     {
       "txt": "Dividende versé sur 2 des 5 derniers exercices.",
       "coul": "orange"
-     },
-     {
-      "txt": "Taux de distribution de 51 % du bénéfice.",
-      "coul": "vert"
      }
     ],
     "valorisation": [
@@ -1633,7 +1617,7 @@
    ],
    "conclusion": [
     "Recommandation plafonnée à \"Conserver\" : ce titre fait partie des 20 % les moins échangés du marché (risque de ne pas pouvoir exécuter un ordre dans de bonnes conditions), indépendamment de la qualité de ses fondamentaux.",
-    "Nous recommandons de conserver NEI-CEDA COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et un dividende bien assis et une dynamique favorable.",
+    "Nous recommandons de conserver NEI-CEDA COTE D'IVOIRE. L'entreprise affiche une rentabilité solide et une dynamique favorable.",
     "Au cours actuel de 1 470 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 1 231 et 1 401 FCFA, soit environ 5 % à 16 % sous le cours actuel."
    ],
    "score_global": 55,
@@ -1684,7 +1668,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.61 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.61 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -1765,7 +1749,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.82 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 5.82 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -1845,7 +1829,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.67 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 4.67 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -1925,7 +1909,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.17 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.17 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2077,7 +2061,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.25 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 5.25 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -2121,7 +2105,7 @@
    "scores": {
     "performances": 0,
     "perspectives": 50,
-    "remuneration": 83,
+    "remuneration": 100,
     "valorisation": 50
    },
    "libelles": {
@@ -2157,8 +2141,8 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.49 % (médiane du marché : 4.58 %).",
-      "coul": "orange"
+      "txt": "Rendement net d'IRVM de 4.49 % (médiane du marché : 4.49 %).",
+      "coul": "vert"
      },
      {
       "txt": "Dividende versé sur 5 des 5 derniers exercices.",
@@ -2189,8 +2173,8 @@
     "Nous recommandons de conserver TRACTAFRIC MOTORS COTE D'IVOIRE. L'entreprise affiche un dividende bien assis. En revanche, des performances dégradées appellent à la vigilance.",
     "Au cours actuel de 3 650 FCFA, le titre se traite au-dessus de la fourchette d'entrée calculée. Pour entrer ou renforcer, le prix conseillé se situe entre 2 667 et 3 035 FCFA, soit environ 17 % à 27 % sous le cours actuel."
    ],
-   "score_global": 45.8,
-   "marge_categorie": 7.8,
+   "score_global": 50.0,
+   "marge_categorie": 12.0,
    "proche_seuil": false,
    "secteur_taille": 7,
    "secteur_repli_marche": false,
@@ -2370,7 +2354,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.81 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 2.81 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2450,7 +2434,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.60 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.60 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2529,7 +2513,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.99 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.99 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2609,7 +2593,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.41 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.41 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2689,7 +2673,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 4.00 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 4.00 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2838,7 +2822,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 2.45 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 2.45 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2918,7 +2902,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.12 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.12 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -2998,7 +2982,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 39.70 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 39.70 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -3078,7 +3062,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 6.37 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 6.37 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -3158,7 +3142,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 3.78 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 3.78 % (médiane du marché : 4.49 %).",
       "coul": "orange"
      },
      {
@@ -3306,7 +3290,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 9.20 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 9.20 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -3387,7 +3371,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 6.29 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 6.29 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
@@ -3468,7 +3452,7 @@
     ],
     "remuneration": [
      {
-      "txt": "Rendement net d'IRVM de 5.73 % (médiane du marché : 4.58 %).",
+      "txt": "Rendement net d'IRVM de 5.73 % (médiane du marché : 4.49 %).",
       "coul": "vert"
      },
      {
